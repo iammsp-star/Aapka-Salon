@@ -3,6 +3,17 @@
 Mobile-first, multi-role Salon & Barbershop Management PWA for Indian salons.
 Built with **Next.js 14 (App Router) + TypeScript + Tailwind CSS + Lucide + Recharts**.
 
+## 🔗 Demo
+
+**Live demo:** _deploy pending — see below_
+
+> The demo link will be added here once the first Vercel deployment is live.
+> Deploy in one command:
+> ```bash
+> vercel login        # one-time browser auth
+> vercel --prod
+> ```
+
 ## Run
 
 ```bash
