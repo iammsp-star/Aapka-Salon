@@ -5,14 +5,11 @@ Built with **Next.js 14 (App Router) + TypeScript + Tailwind CSS + Lucide + Rech
 
 ## 🔗 Demo
 
-**Live demo:** _deploy pending — see below_
+**Live demo:** https://iammsp-star.github.io/Aapka-Salon/
 
-> The demo link will be added here once the first Vercel deployment is live.
-> Deploy in one command:
-> ```bash
-> vercel login        # one-time browser auth
-> vercel --prod
-> ```
+> Source repo: https://github.com/iammsp-star/Aapka-Salon
+> The demo is a static build deployed to GitHub Pages (`gh-pages` branch).
+> To redeploy: `STATIC_EXPORT=1 NEXT_PUBLIC_BASE_PATH=/Aapka-Salon next build`, copy `out/` to `gh-pages`.
 
 ## Run
 
